@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "luca-martinelli-09",
+    "email": "martinelliluca98@gmail.com"
+  },
+  "records": {
+    "NS": ["arya.ns.cloudflare.com", "dom.ns.cloudflare.com"]
+  }
+}
